@@ -1,0 +1,152 @@
+KẾT QUẢ CHI TIẾT BÀI TOÁN BIN PACKING
+==================================================
+
+                                                
+================================================================================
+Thuật toán                Số thùng        Thời gian (s)   Độ đầy trung bình
+--------------------------------------------------------------------------------
+First Fit (Greedy)        4               0.0000          68.75          %
+Best Fit (Greedy)         4               0.0000          68.75          %
+Dynamic Programming       4               0.0000          68.75          %
+Branch and Bound          4               0.0000          68.75          %
+================================================================================
+
+Chi tiết giải pháp First Fit (Greedy):
+----------------------------------------
+Thùng 1:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 9.1
+  - Còn trống: 0.9
+  - Các món hàng:
+    + Món 0: 4.5
+    + Món 1: 2.7
+    + Món 3: 1.9
+
+Thùng 2:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 8.2
+  - Còn trống: 1.8
+  - Các món hàng:
+    + Món 2: 3.2
+    + Món 4: 5.0
+
+Thùng 3:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 6.1
+  - Còn trống: 3.9
+  - Các món hàng:
+    + Món 5: 2.3
+    + Món 6: 3.8
+
+Thùng 4:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 4.1
+  - Còn trống: 5.9
+  - Các món hàng:
+    + Món 7: 4.1
+
+
+Chi tiết giải pháp Best Fit (Greedy):
+----------------------------------------
+Thùng 1:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 9.1
+  - Còn trống: 0.9
+  - Các món hàng:
+    + Món 0: 4.5
+    + Món 1: 2.7
+    + Món 3: 1.9
+
+Thùng 2:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 8.2
+  - Còn trống: 1.8
+  - Các món hàng:
+    + Món 2: 3.2
+    + Món 4: 5.0
+
+Thùng 3:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 6.1
+  - Còn trống: 3.9
+  - Các món hàng:
+    + Món 5: 2.3
+    + Món 6: 3.8
+
+Thùng 4:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 4.1
+  - Còn trống: 5.9
+  - Các món hàng:
+    + Món 7: 4.1
+
+
+Chi tiết giải pháp Dynamic Programming:
+----------------------------------------
+Thùng 1:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 7.2
+  - Còn trống: 2.8
+  - Các món hàng:
+    + Món 0: 4.5
+    + Món 1: 2.7
+
+Thùng 2:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 5.1
+  - Còn trống: 4.9
+  - Các món hàng:
+    + Món 2: 3.2
+    + Món 3: 1.9
+
+Thùng 3:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 7.3
+  - Còn trống: 2.7
+  - Các món hàng:
+    + Món 4: 5.0
+    + Món 5: 2.3
+
+Thùng 4:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 7.9
+  - Còn trống: 2.1
+  - Các món hàng:
+    + Món 6: 3.8
+    + Món 7: 4.1
+
+
+Chi tiết giải pháp Branch and Bound:
+----------------------------------------
+Thùng 1:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 9.1
+  - Còn trống: 0.9
+  - Các món hàng:
+    + Món 0: 4.5
+    + Món 1: 2.7
+    + Món 3: 1.9
+
+Thùng 2:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 8.2
+  - Còn trống: 1.8
+  - Các món hàng:
+    + Món 2: 3.2
+    + Món 4: 5.0
+
+Thùng 3:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 6.1
+  - Còn trống: 3.9
+  - Các món hàng:
+    + Món 5: 2.3
+    + Món 6: 3.8
+
+Thùng 4:
+  - Dung lượng: 10.0
+  - Đã sử dụng: 4.1
+  - Còn trống: 5.9
+  - Các món hàng:
+    + Món 7: 4.1
+
